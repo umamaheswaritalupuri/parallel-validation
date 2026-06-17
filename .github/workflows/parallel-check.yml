@@ -1,5 +1,4 @@
 name: parallel-check
-
 on:
   push:
     branches:
